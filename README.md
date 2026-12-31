@@ -219,9 +219,9 @@ Ce projet est sous licence **MIT**. Voir le fichier [LICENSE](LICENSE) pour plus
 
 **Liberté · Égalité · Fraternité**
 
-République Française — Ministère de l'Économie, des Finances et de la Souveraineté industrielle et numérique
+République Française  
 
-**© 2026 · RECHERCHES FINANCIÈRES · gunout**
+**© 2026 · RECHERCHES SANITAIRES · gunout**
 
 </div>
 

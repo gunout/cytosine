@@ -25,6 +25,19 @@
 
 ---
 
+## EXPLICATION :
+
+2080
+1106.( 974 ) <<< ce pourquoi le Departement est concerné .
+582.524.450
+302.280.244.206
+153.149.131.113.93
+73.80.69.62.51.42
+28.45.35.34.28.23.19
+3.25.20.15.19.9.14.5 = ( Base 10 ) C.Y.T.O.S.I.N.E
+
+---
+
 ## Sommaire
 
 - [Présentation](#présentation)

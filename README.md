@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧬 Cytosine & Séquence GTAC
+# 🧬 974 DEPARTEMENT de la Cytosine & Séquence GTAC
 
 **Page pédagogique interactive unissant quatre niveaux de lecture · Structure chimique → Double hélice 3D · 1 base azotée · 4 nucléotides · 6 liaisons hydrogène · Simulateur séquentiel temps réel**
 
